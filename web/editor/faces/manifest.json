@@ -1,0 +1,70 @@
+{
+  "archive": [
+    {
+      "id": "face_001",
+      "file": "archive/face_001_before.png",
+      "createdAt": "2026-11-29",
+      "label": "改造前-默认白模脸",
+      "note": "恢复用"
+    },
+    {
+      "id": "face_002",
+      "file": "archive/face_002_after.png",
+      "createdAt": "2026-11-29",
+      "label": "几何五官-初版"
+    },
+    {
+      "id": "face_003",
+      "file": "archive/face_003_after2.png",
+      "createdAt": "2026-11-29",
+      "label": "几何五官-位置调整1"
+    },
+    {
+      "id": "face_004",
+      "file": "archive/face_004_after3.png",
+      "createdAt": "2026-11-29",
+      "label": "几何五官-位置调整2"
+    },
+    {
+      "id": "face_005",
+      "file": "archive/face_005_after4.png",
+      "createdAt": "2026-11-29",
+      "label": "几何五官-当前版"
+    },
+    {
+      "id": "face_012",
+      "file": "archive/face_012_sculpt4.png",
+      "createdAt": "2026-11-29",
+      "label": "四区位移雕刻-初版"
+    },
+    {
+      "id": "face_013",
+      "file": "archive/face_013_sculpt5.png",
+      "createdAt": "2026-11-29",
+      "label": "四区位移雕刻-加强版"
+    },
+    {
+      "id": "face_014",
+      "file": "archive/face_014_refsculpt.png",
+      "createdAt": "2026-11-29",
+      "label": "参考比例雕刻-过强（已弃用）"
+    },
+    {
+      "id": "face_015",
+      "file": "archive/face_015_gentle.png",
+      "createdAt": "2026-11-29",
+      "label": "轻收窄+微尖下颌-当前"
+    },
+    {
+      "id": "face_016",
+      "file": "archive/face_016_medium.png",
+      "createdAt": "2026-11-29",
+      "label": "中等幅度-收窄5%+下颌15%"
+    }
+  ],
+  "reference": {
+    "id": "face_ref_001",
+    "file": "reference/face_ref_001.png",
+    "label": "参考图-面部特征"
+  }
+}
