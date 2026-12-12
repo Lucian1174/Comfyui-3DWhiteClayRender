@@ -11,6 +11,7 @@ Comfyui-3DWhiteClayRender 是一个运行在 ComfyUI 内的 3D 白模姿势工�
 https://github.com/user-attachments/assets/5e9b8ff1-543a-4a5a-9dde-8390227b6d26
 
 ## 功能
+<img width="1700" height="863" alt="pose获" src="https://github.com/user-attachments/assets/25a86d51-ac7a-4047-8e3a-195789a164f8" />
 
 - **完整 3D 白模编辑器**
   - 最多 4 个人偶同台
