@@ -1,0 +1,8 @@
+# ComfyUI already provides torch, aiohttp, folder_paths and PIL in its runtime.
+# These are the only additional packages used by this custom node.
+#
+# Do not install a separate torch build into a ComfyUI environment unless you
+# know exactly how that environment is configured.
+
+numpy
+Pillow
