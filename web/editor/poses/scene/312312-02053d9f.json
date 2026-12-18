@@ -1,0 +1,429 @@
+{
+  "id": "02053d9f-def9-4505-a446-217a52f6e3d0",
+  "version": 1,
+  "meta": {
+    "name": "312312",
+    "category": "未分类",
+    "tags": [],
+    "createdAt": 1796475007927,
+    "updatedAt": 1796475007927
+  },
+  "data": {
+    "output": {
+      "aspect": "2:3",
+      "shortEdge": 1024,
+      "background": {
+        "mode": "dark",
+        "custom": "#d7d1f0"
+      },
+      "skin": {
+        "mode": "beige",
+        "custom": "#ffffff"
+      }
+    },
+    "camera": {
+      "locked": false,
+      "yaw": 0,
+      "pitch": 0,
+      "distance": 1.3334079655206406,
+      "panX": 0.0021825165871260624,
+      "panY": 0,
+      "fov": 46
+    },
+    "lights": {
+      "ambient": {
+        "color": "hsl(250, 32%, 94%)",
+        "intensity": 0.55
+      },
+      "directional": {
+        "color": "hsl(46, 34%, 96%)",
+        "intensity": 0.8,
+        "azimuth": 0,
+        "elevation": 22,
+        "softness": 0.5
+      },
+      "points": [
+        {
+          "enabled": false,
+          "color": "hsl(200, 80%, 72%)",
+          "intensity": 0.5,
+          "x": -130,
+          "y": -40,
+          "radius": 130,
+          "decay": 0.6
+        },
+        {
+          "enabled": false,
+          "color": "hsl(322, 78%, 74%)",
+          "intensity": 0.5,
+          "x": 130,
+          "y": -20,
+          "radius": 130,
+          "decay": 0.6
+        },
+        {
+          "enabled": false,
+          "color": "hsl(48, 92%, 72%)",
+          "intensity": 0.5,
+          "x": 0,
+          "y": 70,
+          "radius": 130,
+          "decay": 0.6
+        }
+      ],
+      "highlight": 0.55,
+      "fill": 0.32,
+      "gray": 0.84
+    },
+    "figures": [
+      {
+        "id": "fig-1",
+        "name": "姿势 1",
+        "x": 70.52747001967039,
+        "y": 53.51015093498928,
+        "z": 0,
+        "facing": 1,
+        "scale": 1,
+        "lean": 0,
+        "pitch": 20,
+        "turn": 82.80000000000001,
+        "angles": {
+          "torso": 0,
+          "head": 0,
+          "armL": 33.75897155414168,
+          "foreL": 62.58573568802626,
+          "handL": 0,
+          "armR": -56.803279148523245,
+          "foreR": 11.615721382876359,
+          "handR": 0,
+          "thighL": -72.14395366459757,
+          "shinL": -51.97093407663374,
+          "footL": 0,
+          "thighR": 4,
+          "shinR": 1,
+          "footR": 0
+        },
+        "depth": {},
+        "body": {
+          "weight": 1,
+          "muscle": 1,
+          "height": 1,
+          "headSize": 1,
+          "spine": 1,
+          "shoulder": 1,
+          "waist": 1,
+          "clavicleL": 1,
+          "clavicleR": 1,
+          "hipOffsetL": 1,
+          "hipOffsetR": 1,
+          "upperArmL": 1,
+          "upperArmR": 1,
+          "forearmL": 1,
+          "forearmR": 1,
+          "armThickness": 1,
+          "armThicknessL": 1,
+          "armThicknessR": 1,
+          "handL": 1,
+          "handR": 1,
+          "thighL": 1,
+          "thighR": 1,
+          "shinL": 1,
+          "shinR": 1,
+          "footL": 1,
+          "footR": 1
+        },
+        "hands": {
+          "L": {
+            "wrist": 0,
+            "palm": 0,
+            "curl": 0,
+            "spread": 0,
+            "thumb": 12,
+            "fingers": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "R": {
+            "wrist": 0,
+            "palm": 0,
+            "curl": 0,
+            "spread": 0,
+            "thumb": 12,
+            "fingers": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "id": "fig-2",
+        "name": "姿势 2",
+        "x": -178.602873373865,
+        "y": 30.502424694436186,
+        "z": 0,
+        "facing": 1,
+        "scale": 1,
+        "lean": 0,
+        "pitch": 0,
+        "turn": 0,
+        "angles": {
+          "torso": 0,
+          "head": 0,
+          "armL": -27,
+          "foreL": 6,
+          "handL": 0,
+          "armR": 27,
+          "foreR": -6,
+          "handR": 0,
+          "thighL": -4,
+          "shinL": 1,
+          "footL": 0,
+          "thighR": 4,
+          "shinR": 1,
+          "footR": 0
+        },
+        "depth": {},
+        "body": {
+          "weight": 1,
+          "muscle": 1,
+          "height": 1,
+          "headSize": 1,
+          "spine": 1,
+          "shoulder": 1,
+          "waist": 1,
+          "clavicleL": 1,
+          "clavicleR": 1,
+          "hipOffsetL": 1,
+          "hipOffsetR": 1,
+          "upperArmL": 1,
+          "upperArmR": 1,
+          "forearmL": 1,
+          "forearmR": 1,
+          "armThickness": 1,
+          "armThicknessL": 1,
+          "armThicknessR": 1,
+          "handL": 1,
+          "handR": 1,
+          "thighL": 1,
+          "thighR": 1,
+          "shinL": 1,
+          "shinR": 1,
+          "footL": 1,
+          "footR": 1
+        },
+        "hands": {
+          "L": {
+            "wrist": 0,
+            "palm": 0,
+            "curl": 0,
+            "spread": 0,
+            "thumb": 12,
+            "fingers": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "R": {
+            "wrist": 0,
+            "palm": 0,
+            "curl": 0,
+            "spread": 0,
+            "thumb": 12,
+            "fingers": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "id": "f3367bd3-b9fb-4df5-8ab7-d87ff40cb1b3",
+        "name": "姿势 3",
+        "x": -77.98943599675974,
+        "y": 21.339799185163116,
+        "z": 0,
+        "facing": 1,
+        "scale": 1,
+        "lean": 0,
+        "pitch": 0,
+        "turn": 0,
+        "angles": {
+          "torso": 0,
+          "head": 0,
+          "armL": 11.253059710498519,
+          "foreL": 88.98684831485474,
+          "handL": 0,
+          "armR": -57.04624472762737,
+          "foreR": -2.005707355755021,
+          "handR": 0,
+          "thighL": -171.45664923449402,
+          "shinL": 0.15780998212972008,
+          "footL": 0,
+          "thighR": -7.933032291417817,
+          "shinR": -1.0600844643786331,
+          "footR": 0
+        },
+        "depth": {},
+        "body": {
+          "weight": 1,
+          "muscle": 1,
+          "height": 1,
+          "headSize": 1,
+          "spine": 1,
+          "shoulder": 1,
+          "waist": 1,
+          "clavicleL": 1,
+          "clavicleR": 1,
+          "hipOffsetL": 1,
+          "hipOffsetR": 1,
+          "upperArmL": 1,
+          "upperArmR": 1,
+          "forearmL": 1,
+          "forearmR": 1,
+          "armThickness": 1,
+          "armThicknessL": 1,
+          "armThicknessR": 1,
+          "handL": 1,
+          "handR": 1,
+          "thighL": 1,
+          "thighR": 1,
+          "shinL": 1,
+          "shinR": 1,
+          "footL": 1,
+          "footR": 1
+        },
+        "hands": {
+          "L": {
+            "wrist": 0,
+            "palm": 0,
+            "curl": 0,
+            "spread": 0,
+            "thumb": 12,
+            "fingers": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "R": {
+            "wrist": 0,
+            "palm": 0,
+            "curl": 0,
+            "spread": 0,
+            "thumb": 12,
+            "fingers": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "id": "98617666-eab1-4acc-a8d5-b8df56c1c5b4",
+        "name": "姿势 4",
+        "x": 159.06236391758367,
+        "y": 37.75423650091669,
+        "z": 0,
+        "facing": 1,
+        "scale": 1,
+        "lean": -3,
+        "pitch": -6,
+        "turn": 6,
+        "angles": {
+          "torso": 0,
+          "head": 0,
+          "armL": -104.60259093140638,
+          "foreL": 63.9862418211967,
+          "handL": 0,
+          "armR": 101.37407125569928,
+          "foreR": -65.33496931439288,
+          "handR": 0,
+          "thighL": -4,
+          "shinL": 1,
+          "footL": 0,
+          "thighR": 4,
+          "shinR": 1,
+          "footR": 0
+        },
+        "depth": {},
+        "body": {
+          "weight": 1,
+          "muscle": 1,
+          "height": 1,
+          "headSize": 1,
+          "spine": 1,
+          "shoulder": 1,
+          "waist": 1,
+          "clavicleL": 1,
+          "clavicleR": 1,
+          "hipOffsetL": 1,
+          "hipOffsetR": 1,
+          "upperArmL": 1,
+          "upperArmR": 1,
+          "forearmL": 1,
+          "forearmR": 1,
+          "armThickness": 1,
+          "armThicknessL": 1,
+          "armThicknessR": 1,
+          "handL": 1,
+          "handR": 1,
+          "thighL": 1,
+          "thighR": 1,
+          "shinL": 1,
+          "shinR": 1,
+          "footL": 1,
+          "footR": 1
+        },
+        "hands": {
+          "L": {
+            "wrist": 0,
+            "palm": 0,
+            "curl": 0,
+            "spread": 0,
+            "thumb": 12,
+            "fingers": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "R": {
+            "wrist": 0,
+            "palm": 0,
+            "curl": 0,
+            "spread": 0,
+            "thumb": 12,
+            "fingers": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    ]
+  }
+}

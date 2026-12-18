@@ -1,0 +1,40 @@
+{
+  "presets": [
+    {
+      "key": "01-lively",
+      "label": "活力少女",
+      "dataFile": "01-lively.json",
+      "imageFile": "01-lively.png"
+    },
+    {
+      "key": "02-sport",
+      "label": "运动少女",
+      "dataFile": "02-sport.json",
+      "imageFile": "02-sport.png"
+    },
+    {
+      "key": "03-yoga",
+      "label": "瑜伽少女",
+      "dataFile": "03-yoga.json",
+      "imageFile": "03-yoga.png"
+    },
+    {
+      "key": "04-fitness",
+      "label": "健美少女",
+      "dataFile": "04-fitness.json",
+      "imageFile": "04-fitness.png"
+    },
+    {
+      "key": "05-elegant",
+      "label": "端庄少女",
+      "dataFile": "05-elegant.json",
+      "imageFile": "05-elegant.png"
+    },
+    {
+      "key": "06-lazy",
+      "label": "慵懒少女",
+      "dataFile": "06-lazy.json",
+      "imageFile": "06-lazy.png"
+    }
+  ]
+}
